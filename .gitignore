@@ -3,3 +3,7 @@ bin/
 obj/
 output/
 logs/
+*.user
+*.suo
+*.exe
+*.dll
