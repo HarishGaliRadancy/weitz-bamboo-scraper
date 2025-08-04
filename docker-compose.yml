@@ -1,0 +1,8 @@
+﻿services:
+  scraper:
+    build: .
+    image: weitzbamboo:latest
+    restart: "no"  # ✅ Ensure the container does NOT restart after scraping is done
+    volumes:
+      - ./output:/app/output         # ✅ Host folder for XML output
+      - ./logs:/app/logs             # ✅ Host folder for logs
